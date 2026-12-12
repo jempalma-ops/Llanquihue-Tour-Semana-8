@@ -26,7 +26,7 @@ Para ello, se implementa la interfaz `Registrable`, que establece el método `mo
 
 Además, se incorpora la superclase `RecursoAgencia`, que permite reutilizar el atributo común `nombre` mediante herencia.
 
-Se utiliza una colección genérica de tipo `ArrayList<Registrable>`, que permite almacenar diferentes tipos de entidades en una misma lista. Mediante un recorrido `for-each` y el uso de `instanceof`, se identifica el tipo de cada objeto y se obtiene información específica de acuerdo con la clase a la que pertenece.
+Se utiliza una colección genérica de tipo `ArrayList<Registrable>`, que permite almacenar diferentes tipos de entidades en una misma lista. Mediante un recorrido `for-each` y el uso de `instanceof`, se identifica el tipo de cada objeto y se contabiliza la cantidad de guías turísticos, vehículos y colaboradores externos registrados.
 
 El sistema también mantiene la jerarquía de servicios turísticos desarrollada en las actividades anteriores y permite registrar entidades y visualizar información mediante ventanas gráficas utilizando `JOptionPane`.
 
