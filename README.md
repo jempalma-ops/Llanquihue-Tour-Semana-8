@@ -126,7 +126,7 @@ Además, se aplica el concepto de **polimorfismo** mediante referencias de tipo 
 
 Se utiliza la sobrescritura de métodos mediante `@Override`, permitiendo que cada clase implemente su propio comportamiento para mostrar la información correspondiente.
 
-Por otra parte, se utiliza `instanceof` para identificar el tipo de entidad almacenada y realizar un casting que permite acceder a sus atributos específicos mediante los Getters.
+Por otra parte, se utiliza `instanceof` para identificar el tipo de entidad almacenada en la colección y realizar un conteo diferenciado de guías turísticos, vehículos y colaboradores externos.
 
 ---
 
@@ -144,7 +144,7 @@ Por otra parte, se utiliza `instanceof` para identificar el tipo de entidad alma
 - Uso de un método para agregar entidades mediante la interfaz `Registrable`.
 - Aplicación de un bucle `for-each` para recorrer las colecciones.
 - Uso de `instanceof` para identificar los distintos tipos de entidades.
-- Aplicación de casting para acceder a información específica de cada clase.
+- Conteo diferenciado de guías turísticos, vehículos y colaboradores externos.
 - Generación de un resumen con la información y cantidad de entidades registradas.
 - Implementación de cinco servicios turísticos iniciales.
 - Sobrescritura de métodos mediante `@Override`.
@@ -167,7 +167,7 @@ Al seleccionar las opciones de registro, el sistema solicita los datos correspon
 
 Los objetos se almacenan en una colección `ArrayList<Registrable>`, permitiendo mantener diferentes tipos de entidades dentro de una misma lista.
 
-Al seleccionar la opción de mostrar registros, el sistema recorre la colección mediante `for-each`, identifica los tipos de objetos utilizando `instanceof` y muestra sus características específicas, junto con la cantidad total de registros de cada categoría.
+Al seleccionar la opción de mostrar registros, el sistema recorre la colección mediante `for-each`, identifica los tipos de objetos utilizando `instanceof` y muestra sus respectivos resúmenes, junto con la cantidad de registros de cada categoría.
 
 Además, al seleccionar la opción de servicios turísticos, se visualizan los cinco servicios almacenados en la colección `List<ServicioTuristico>`.
 
@@ -186,6 +186,7 @@ Además, al seleccionar la opción de servicios turísticos, se visualizan los c
 ---
 
 **Repositorio GitHub:** https://github.com/jempalma-ops/Llanquihue-Tour-Semana-8.git
+
 **Fecha de entrega:** 14/12/2026
 
 ---
