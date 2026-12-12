@@ -100,7 +100,7 @@ Es una subclase de `ServicioTuristico` que representa las excursiones culturales
 
 **10. GestorEntidades**
 
-Clase encargada de administrar las entidades registradas en el sistema. Utiliza una colección ArrayList<Registrable> para almacenar distintos tipos de objetos, recorre la colección mediante un ciclo for-each y utiliza instanceof para identificar cada tipo de entidad y contabilizar los registros correspondientes.
+Clase encargada de administrar las entidades registradas en el sistema. Utiliza una colección `ArrayList<Registrable>` para almacenar distintos tipos de objetos, recorre la colección mediante un ciclo `for-each` y utiliza `instanceof` para identificar cada tipo de entidad y contabilizar los registros correspondientes.
 
 **11. GestorServicios**
 
