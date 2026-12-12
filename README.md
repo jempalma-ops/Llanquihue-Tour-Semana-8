@@ -185,7 +185,7 @@ Además, al seleccionar la opción de servicios turísticos, se visualizan los c
 
 ---
 
-**Repositorio GitHub:** 
+**Repositorio GitHub:** https://github.com/jempalma-ops/Llanquihue-Tour-Semana-8.git
 **Fecha de entrega:** 14/12/2026
 
 ---
